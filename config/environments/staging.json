@@ -1,0 +1,12 @@
+{
+  "baseUrl": "https://staging.example.com",
+  "browserType": "chromium",
+  "pageLoadTimeout": 45000,
+  "elementTimeout": 15000,
+  "retryCount": 2,
+  "workers": 3,
+  "credentials": {
+    "username": "staging_user@example.com",
+    "password": "staging_password"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "baseUrl": "https://www.example.com",
+  "browserType": "chromium",
+  "pageLoadTimeout": 60000,
+  "elementTimeout": 20000,
+  "retryCount": 2,
+  "workers": 2,
+  "credentials": {
+    "username": "prod_user@example.com",
+    "password": "prod_password"
+  }
+}

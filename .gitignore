@@ -1,0 +1,8 @@
+node_modules/
+dist/
+reports/html-report/
+reports/test-results/
+reports/screenshots/
+test-data/auth.json
+*.env
+.DS_Store

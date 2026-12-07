@@ -1,0 +1,11 @@
+=== TAB SNAPSHOT for "Tenant Create" ===
+frame url: https://automationzone.surpaassaas.com/surpaas/
+  text="All" firstSpan="" cls="shrink-0 whitespace-nowrap rounded-full px-4 py-1.5 text-[13px] font-semibold transition
+ "
+  text="Tenant Create1" firstSpan="Tenant Create" cls="flex shrink-0 items-center gap-2 whitespace-nowrap rounded-full px-4 py-1.5 text-[13px] fo"
+  text="Tenant Delete / Unsubscribe1" firstSpan="Tenant Delete / Unsubscribe" cls="flex shrink-0 items-center gap-2 whitespace-nowrap rounded-full px-4 py-1.5 text-[13px] fo"
+  text="Tenant Activate" firstSpan="Tenant Activate" cls="flex shrink-0 items-center gap-2 whitespace-nowrap rounded-full px-4 py-1.5 text-[13px] fo"
+  text="Tenant Deactivate" firstSpan="Tenant Deactivate" cls="flex shrink-0 items-center gap-2 whitespace-nowrap rounded-full px-4 py-1.5 text-[13px] fo"
+  text="Subscription Upgrade" firstSpan="Subscription Upgrade" cls="flex shrink-0 items-center gap-2 whitespace-nowrap rounded-full px-4 py-1.5 text-[13px] fo"
+  text="Subscription Update" firstSpan="Subscription Update" cls="flex shrink-0 items-center gap-2 whitespace-nowrap rounded-full px-4 py-1.5 text-[13px] fo"
+  text="Upload Plugin" firstSpan="Upload Plugin" cls="inline-flex items-center justify-center gap-1.5 whitespace-nowrap rounded-lg bg-gradient-t"

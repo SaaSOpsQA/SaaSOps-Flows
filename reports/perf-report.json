@@ -1,0 +1,19 @@
+{
+  "generatedAt": "2026-11-25T13:21:59.231Z",
+  "totalMs": 60845,
+  "count": 1,
+  "slowest": [
+    {
+      "label": "Step 1: Login",
+      "ms": 60845,
+      "ts": 1795612919228
+    }
+  ],
+  "all": [
+    {
+      "label": "Step 1: Login",
+      "ms": 60845,
+      "ts": 1795612919228
+    }
+  ]
+}

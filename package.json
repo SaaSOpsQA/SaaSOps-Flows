@@ -1,0 +1,38 @@
+{
+  "name": "playwright-automation-framework",
+  "version": "1.0.0",
+  "description": "Playwright test automation framework with POM and data-driven approach",
+  "scripts": {
+    "test": "npx playwright test",
+    "test:e2e": "npx playwright test tests/subscription/subscription-plan-e2e.spec.ts --project=chromium --workers=1",
+    "test:saasops": "npx playwright test tests/saas-operations/create-profile-e2e.spec.ts --project=chromium --workers=1",
+    "test:xmt": "npx playwright test tests/saas-operations/xmt-flow-e2e.spec.ts --project=chromium --workers=1",
+    "test:xmt:heal": "cross-env MCP_HEAL=1 npx playwright test tests/saas-operations/xmt-flow-e2e.spec.ts --project=chromium --workers=1",
+    "test:dev": "cross-env TEST_ENV=dev npx playwright test",
+    "test:staging": "cross-env TEST_ENV=staging npx playwright test",
+    "test:production": "cross-env TEST_ENV=production npx playwright test",
+    "test:headed": "npx playwright test --headed",
+    "test:debug": "npx playwright test --debug",
+    "test:ui": "npx playwright test --ui",
+    "report": "npx playwright show-report reports/html-report",
+    "save:auth": "npx ts-node scripts/save-auth.ts"
+  },
+  "keywords": [
+    "playwright",
+    "automation",
+    "testing",
+    "pom",
+    "data-driven"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@playwright/test": "1.45.3",
+    "@types/node": "20.14.12",
+    "cross-env": "7.0.3",
+    "ts-node": "^10.9.2",
+    "typescript": "^7.0.2",
+    "xlsx": "0.18.5",
+    "xlsx-js-style": "^1.2.0"
+  }
+}

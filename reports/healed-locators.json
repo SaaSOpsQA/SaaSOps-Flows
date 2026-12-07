@@ -1,0 +1,33 @@
+{
+  "login.username": {
+    "by": "css",
+    "value": "input[name=\"username\"]",
+    "healedAt": "2026-11-11T10:27:11.699Z"
+  },
+  "login.password": {
+    "by": "css",
+    "value": "input[name=\"password\"]",
+    "healedAt": "2026-11-11T10:27:19.784Z"
+  },
+  "login.signIn": {
+    "by": "role",
+    "value": "button",
+    "name": "Sign In",
+    "healedAt": "2026-11-11T10:27:27.848Z"
+  },
+  "saasOps.menu": {
+    "by": "text",
+    "value": "SaaS Operation",
+    "healedAt": "2026-11-11T10:27:39.884Z"
+  },
+  "profile.groupName": {
+    "by": "placeholder",
+    "value": "Type or select a group name",
+    "healedAt": "2026-11-11T10:31:30.249Z"
+  },
+  "profile.applicationName": {
+    "by": "placeholder",
+    "value": "Type or select an application name",
+    "healedAt": "2026-11-11T10:31:39.884Z"
+  }
+}

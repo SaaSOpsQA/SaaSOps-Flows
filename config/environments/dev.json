@@ -1,0 +1,12 @@
+{
+  "baseUrl": "https://endgame.qaops.smartersaas.com:9000/surpaas/",
+  "browserType": "chromium",
+  "pageLoadTimeout": 60000,
+  "elementTimeout": 15000,
+  "retryCount": 1,
+  "workers": 4,
+  "credentials": {
+    "username": "dinesh@corenttech.com",
+    "password": "Corent@123$#"
+  }
+}
